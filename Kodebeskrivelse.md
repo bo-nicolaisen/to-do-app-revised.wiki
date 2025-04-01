@@ -30,5 +30,5 @@
     ellers kald BuildLanding
 
  ### clearMain
-     slet html i main element
+     slet html i main element og fjern loader class
 

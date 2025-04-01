@@ -1,5 +1,4 @@
-# toDo app revised
-dette er kodebeskrivelsen for denne app
+#kodebeskrivelse
 
 flowcharts kan findes [HER](https://www.figma.com/board/xMeQynZLcqX1pbYHT2akSW/todo-app-flowcharts?node-id=1-150&t=AiZYB2UAP8qXWJR1-1)
 

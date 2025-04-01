@@ -29,3 +29,6 @@
       kald BuildLanding 
     ellers kald BuildLanding
 
+ ### clearMain
+     slet html i main element
+

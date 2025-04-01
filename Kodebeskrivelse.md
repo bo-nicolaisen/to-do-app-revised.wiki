@@ -27,7 +27,7 @@
       ellers skriv "Ingen todo lists Du har ingen todo lister endnu. Klik på knappen for at tilføje en ny liste."
      
      
-  ### BuildNewListView modtager array
+  ### BuildNewListOverlay
       clear main
       byg inputs
       * liste navn
@@ -50,8 +50,31 @@
  ### ReadData
      læs data i localstorage og returner det
 
- ### ReadData
-     læs data i localstorage og returner det
+ ### BuildProfileView
+     clear main
+     but profil edit skærm som i design
+     callback ProfileCallBack "ok" eller "cancel"
 
+ ### ProfileCallBack 
+     hvis ok
+      hent værdi fra navn felt. hvis tomt errormessage felt "skriv navn"
+      ellers tilføj navn til profile i myData
+      save mydata
+      kald BuildLanding 
+     ellers
+      BuildLanding 
 
+ ### FooterCallback modtager funktions string
+     hvis "new"
+      er state list så kald BuildNewListOverlay
+      er state "item" så kald BuildNewItemOverlay
+
+      hvis "home"
+      buildLandingPage
+
+      hvis "delete"
+      er state list så kald DeleteList
+      er state "item" så kald delete item
+
+     
 
